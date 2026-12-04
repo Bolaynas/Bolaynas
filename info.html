@@ -8,6 +8,19 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
+<script>
+function copiarIP() {
+  navigator.clipboard.writeText("Bolaynas.aternos.me")
+    .then(() => {
+      const boton = document.getElementById("copy-ip");
+      boton.textContent = "¡IP COPIADA!";
+    })
+    .catch(() => {
+      alert("No se pudo copiar la IP.");
+    });
+}
+</script>
+
 <body class="info-page">
 
     <header class="navbar">
